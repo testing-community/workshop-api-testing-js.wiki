@@ -13,10 +13,21 @@ Para más detalles y conocer todas las opciones de `npm install`, visite el sigu
 ## mocha
 mocha es el framewok de test utilizado para este workshop, para obtener mayor información, revise la documentación oficial de mocha: https://mochajs.org/
 
+## chai
+chai es la librería que se usa para el workshop para hace la hacer la verificación de los llamados a las APIs: http://chaijs.com/
+
 ## HTTP
 Ya que lo que estamos probando son servicios que utilizan `HTTP` como protocolo de comunicación, es importante que tenga buenas bases, sobre el mismo. Wikipedia nos ofrece una buena información: https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto
 
-## Modelo de madures de REST
+## Modelo de madurés de REST
 Sobre este modelo y sus niveles, se puede seguir esta entrada en el blog de Martin Fowler: https://martinfowler.com/articles/richardsonMaturityModel.html
 
+## Programación asincrónica
+Este concepto es muy importante para el workshop, ya que los diferentes llamados a API que se estarán haciendo son llamadas asíncronas, si necesita mayor información al respsecto, [esta](https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript#promises) es una buena fuente, particularmente el apartado de [promesas](https://www.pluralsight.com/guides/front-end-javascript/introduction-to-asynchronous-javascript#promises)
+
+## Verificación de código estático
+Para evitar que exista codigo sospechoso, confuso o incompatible, se ejecutará una validación de código estática utilizando linters de javascript. En este caso específico se utilizará [eslint](https://eslint.org/) 
+
+## Servidor de Integración continua
+Para este workshop se utilizará `travis ci`, que es un servidor que se encuentra en la nube y que se integra fácilmente con proyectos en github: https://travis-ci.org/
 
