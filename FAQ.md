@@ -32,4 +32,4 @@ Para evitar que exista codigo sospechoso, confuso o incompatible, se ejecutará 
 Para este workshop se utilizará `travis ci`, que es un servidor que se encuentra en la nube y que se integra fácilmente con proyectos en github: https://travis-ci.org/
 
 ## NodeJs
-Es un ambiente de ejecución de javascript del lado del servidor usando el motor V8 de Google. Para conocer el lenguaje visite la documentación de[Nodejs](https://nodejs.org/en/docs/).
+Es un ambiente de ejecución de javascript del lado del servidor usando el motor V8 de Google. Para conocer el lenguaje visite la documentación de [Nodejs](https://nodejs.org/en/docs/).
