@@ -32,4 +32,7 @@ Para evitar que exista codigo sospechoso, confuso o incompatible, se ejecutará 
 Para este workshop se utilizará `travis ci`, que es un servidor que se encuentra en la nube y que se integra fácilmente con proyectos en github: https://travis-ci.org/
 
 ## NodeJs
-Es un ambiente de ejecución de javascript del lado del servidor usando el motor V8 de Google. Para conocer el lenguaje visite la documentación de [Nodejs](https://nodejs.org/en/docs/).
+Es un ambiente de ejecución de javascript del lado del servidor usando el motor V8 de Google. Para conocer el lenguaje visite la documentación de [Nodejs](https://nodejs.org/en/docs/). Para el desarrollo del workshop vamos a trabajar con la mas reciente, se recomienda instalar [nvm](https://github.com/creationix/nvm) para administrar las versiones
+
+## Git
+Git es un sistema de control de versiones distribuído de código abierto, diseñado para manejar desde pequeños hasta grandes proyectos con velocidad y eficiencia. Sepuede descargar desde este [link](https://git-scm.com/downloads) y si no está muy familiarizado con los comandos por terminal, puede instalar una herramienta gráfica como [source tree](https://www.sourcetreeapp.com/) o [tortoise git](https://tortoisegit.org/)
