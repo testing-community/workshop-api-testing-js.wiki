@@ -36,3 +36,6 @@ Es un ambiente de ejecución de javascript del lado del servidor usando el motor
 
 ## Git
 Git es un sistema de control de versiones distribuído de código abierto, diseñado para manejar desde pequeños hasta grandes proyectos con velocidad y eficiencia. Sepuede descargar desde este [link](https://git-scm.com/downloads) y si no está muy familiarizado con los comandos por terminal, puede instalar una herramienta gráfica como [source tree](https://www.sourcetreeapp.com/) o [tortoise git](https://tortoisegit.org/)
+
+## Pull request
+Para el desarrollo del workshop estaremos utilizando pull requests, para mayor información sobre cómo crear un pull request en github siga el siguiente [link](https://help.github.com/articles/creating-a-pull-request/)
