@@ -3,7 +3,7 @@ Para empezar este workshop usted necesita 4 herramientas esencialmente:
 1. Una Terminal, si tienes un sistema operativo Linux o macOS te tengo buenas noticias, esto ya viene por defecto. Si usas Windows necesitarás una consola avanzada te recomendamos: [Cygwin](https://www.cygwin.com/) o [cmder](http://cmder.net/)
 2. [NVM](https://github.com/creationix/nvm)
 3. Un IDE, nosotros trabajamos con [Visual Studio Code](https://code.visualstudio.com/)
-4. Git. [Link]()
+4. Git. [Link](https://github.com/AgileTestingColombia/workshop-api-testing-js/wiki/FAQ#git)
 
 ## Instalar una dependencia con npm
 Para instalar dependencia es necesario conocer el nombre de la librería que se desea instalar. Si se necesita, se puede utilizar la búsqueda del web site de npm (https://www.npmjs.com/search), y una vez se conozca en nombre exacto, utilizar el comando `npm install`. ej:
