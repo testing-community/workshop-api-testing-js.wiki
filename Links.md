@@ -17,4 +17,4 @@
 * Curso completo del Protocolo HTTP. [Link](https://app.pluralsight.com/library/courses/xhttp-fund/table-of-contents)
 
 ## Servicios REST
-* Página de prueba de Servicios. [Link](http://httpbin.org/)
+* Página para hacer prueba de Servicios REST. [Link](http://httpbin.org/)
