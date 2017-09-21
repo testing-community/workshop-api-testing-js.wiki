@@ -42,7 +42,7 @@ Para este workshop se utilizará `travis ci`, que es un servidor que se encuentr
 Es un ambiente de ejecución de javascript del lado del servidor usando el motor V8 de Google. Para conocer el lenguaje visite la documentación de [Nodejs](https://nodejs.org/en/docs/). Para el desarrollo del workshop vamos a trabajar con la mas reciente, se recomienda instalar [nvm](https://github.com/creationix/nvm) para administrar las versiones
 
 ## Git
-Git es un sistema de control de versiones distribuído de código abierto, diseñado para manejar desde pequeños hasta grandes proyectos con velocidad y eficiencia. Sepuede descargar desde este [link](https://git-scm.com/downloads) y si no está muy familiarizado con los comandos por terminal, puede instalar una herramienta gráfica como [source tree](https://www.sourcetreeapp.com/) o [tortoise git](https://tortoisegit.org/)
+Git es un sistema de control de versiones distribuído de código abierto, diseñado para manejar desde pequeños hasta grandes proyectos con velocidad y eficiencia. Se puede descargar desde este [link](https://git-scm.com/downloads), git necesita una configuración inicial la cual la puede encontrar [aquí](https://git-scm.com/book/en/v1/Getting-Started-First-Time-Git-Setup) y si no está muy familiarizado con los comandos por terminal, puede instalar una herramienta gráfica como [source tree](https://www.sourcetreeapp.com/) o [tortoise git](https://tortoisegit.org/)
 
 ## Pull request
 Para el desarrollo del workshop estaremos utilizando pull requests, para mayor información sobre cómo crear un pull request en github siga el siguiente [link](https://help.github.com/articles/creating-a-pull-request/)
