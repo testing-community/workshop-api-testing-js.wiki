@@ -5,7 +5,7 @@
 ## Git
 * Libro oficial de Git. [Link](https://git-scm.com/book/en/v2)
 
-## Protrocolo HTTP
+## Protocolo HTTP
 * Curso completo del Protocolo HTTP. [Link](https://app.pluralsight.com/library/courses/xhttp-fund/table-of-contents)
 
 ## Github API
