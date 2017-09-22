@@ -44,5 +44,8 @@ Es un ambiente de ejecución de javascript del lado del servidor usando el motor
 ## Git
 Git es un sistema de control de versiones distribuído de código abierto, diseñado para manejar desde pequeños hasta grandes proyectos con velocidad y eficiencia. Se puede descargar desde este [link](https://git-scm.com/downloads), git necesita una configuración inicial la cual la puede encontrar [aquí](https://git-scm.com/book/en/v1/Getting-Started-First-Time-Git-Setup) y si no está muy familiarizado con los comandos por terminal, puede instalar una herramienta gráfica como [source tree](https://www.sourcetreeapp.com/) o [tortoise git](https://tortoisegit.org/)
 
+## Feature branch flow
+Adicionar `feature branches` al proceso de desarrollo es una forma facils de incentivar la colaboración y el flujo de colaboración entre los developers; además es fundamental para crear **pull requests**. [Este](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow) link provee información acerca de los feature branches
+
 ## Pull request
 Para el desarrollo del workshop estaremos utilizando pull requests, para mayor información sobre cómo crear un pull request en github siga el siguiente [link](https://help.github.com/articles/creating-a-pull-request/)
