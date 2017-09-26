@@ -1,5 +1,6 @@
 ## Git
 * Libro oficial de Git. [Link](https://git-scm.com/book/en/v2)
+* Curso de Git. [Link](https://www.codeschool.com/courses/try-git)
 
 ## Github
 * Curso completo de Github. [Link](https://app.pluralsight.com/library/courses/github-windows-developers)
